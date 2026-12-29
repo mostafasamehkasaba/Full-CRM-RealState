@@ -1,0 +1,30 @@
+# dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# environment files
+.env
+.env.local
+.env.*.local
+
+# next.js
+.next/
+out/
+build/
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# editors / OS
+.DS_Store
+.idea/
+.vscode/
+
+# vercel / typescript
+.vercel/
+*.tsbuildinfo
+next-env.d.ts
